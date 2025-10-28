@@ -1,0 +1,6 @@
+framework module Pods_rijscholen {
+  umbrella header "Pods-rijscholen-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,5 @@
+ extern const unsigned char Pods_rijscholenVersionString[];
+ extern const double Pods_rijscholenVersionNumber;
+
+ const unsigned char Pods_rijscholenVersionString[] __attribute__ ((used)) = "@(#)PROGRAM:Pods_rijscholen  PROJECT:Pods-1" "\n";
+ const double Pods_rijscholenVersionNumber __attribute__ ((used)) = (double)1.;

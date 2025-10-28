@@ -1,0 +1,6 @@
+framework module Pods_rijscholen_rijscholenUITests {
+  umbrella header "Pods-rijscholen-rijscholenUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

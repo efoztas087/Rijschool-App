@@ -1,0 +1,5 @@
+ extern const unsigned char Pods_rijscholen_rijscholenUITestsVersionString[];
+ extern const double Pods_rijscholen_rijscholenUITestsVersionNumber;
+
+ const unsigned char Pods_rijscholen_rijscholenUITestsVersionString[] __attribute__ ((used)) = "@(#)PROGRAM:Pods_rijscholen_rijscholenUITests  PROJECT:Pods-1" "\n";
+ const double Pods_rijscholen_rijscholenUITestsVersionNumber __attribute__ ((used)) = (double)1.;

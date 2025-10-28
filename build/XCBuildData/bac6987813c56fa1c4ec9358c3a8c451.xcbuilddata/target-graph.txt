@@ -1,0 +1,5 @@
+Target dependency graph (3 targets)
+Target 'Pods-rijscholenTests' in project 'Pods'
+➜ Explicit dependency on target 'Pods-rijscholen' in project 'Pods'
+Target 'Pods-rijscholen-rijscholenUITests' in project 'Pods' (no dependencies)
+Target 'Pods-rijscholen' in project 'Pods' (no dependencies)

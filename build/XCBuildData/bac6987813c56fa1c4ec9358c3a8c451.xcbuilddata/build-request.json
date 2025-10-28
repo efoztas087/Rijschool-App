@@ -1,0 +1,52 @@
+{
+  "buildCommand" : {
+    "command" : "prepareForIndexing",
+    "enableIndexBuildArena" : false,
+    "targets" : null
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "bfdfe7dc352907fc980b868725387e988e94eb873872668a81976ee3c5f0bd87"
+    },
+    {
+      "guid" : "bfdfe7dc352907fc980b868725387e98ebdc2396ce59c065836afe77cba22fde"
+    },
+    {
+      "guid" : "bfdfe7dc352907fc980b868725387e988b4e4688f08d9837c56cf6964bce2ed3"
+    }
+  ],
+  "containerPath" : "/Users/efeoztas/Desktop/rijscholen/Pods/Pods.xcodeproj",
+  "continueBuildingAfterErrors" : true,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "",
+      "buildProductsPath" : "",
+      "derivedDataPath" : "/Users/efeoztas/Library/Developer/Xcode/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/efeoztas/Library/Developer/Xcode/DerivedData/Pods-hizyapyzegaeguddgetbmnqakcgc/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/efeoztas/Library/Developer/Xcode/DerivedData/Pods-hizyapyzegaeguddgetbmnqakcgc/Index.noindex/PrecompiledHeaders",
+      "pchPath" : ""
+    },
+    "configurationName" : "Release",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "NO",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "qos" : "default",
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : true,
+  "useImplicitDependencies" : false,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : false
+}
